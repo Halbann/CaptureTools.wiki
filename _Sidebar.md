@@ -2,30 +2,30 @@
     - What can Capture Tools do?
     - How do I open the UI?
     - Where do Captures go?
-- **Capture**  
+- **[[Capture]]**  
     - How do I start a recording?  
     - What does CRF mean?  
     - Capture Frame Rate and Playback Frame Rate  
     - What is the Sync setting for?  
     - Preview Settings
-    - **Main Camera**
+    - **[[Main Camera]]**
         - Smoothing
         - How does audio capture work?
         - How do I record the UI?
         - Can I record IVA views?
-    - **Multicam**
+    - **[[Multicam]]**
         - Can I select which vessels are in the multicam?
         - Why is it low resolution?
         - What does Target Delay do?
-- **Trace**
+- **[[Trace]]**
     - How do I install the Blender add-on?
     - Why is 24 FPS the default frame-rate?
     - Frame of Reference
-- **Physics**
+- **[[Physics]]**
     - Slow Motion
-- **Animation**
-- **HDRI**
-- **Manual Recording**
-- **Mod Integration**
-- **Feedback**
-- **Known Issues**
+- **[[Animation]]**
+- **[[HDRI]]**
+- **[[Manual Recording]]**
+- **[[Mod Integration]]**
+- **[[Feedback]]**
+- **[[Known Issues]]**
