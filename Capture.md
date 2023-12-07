@@ -33,7 +33,7 @@ In most use cases you will want these to be exactly the same, but the playback o
 
 ## What is the Sync setting for?
 
-The sync setting controls how often the camera's position should be updated. In Unity, KSP's game engine, there are two (sort of) independent frame-rates. The rate that new frames are rendered, which is whatever your final framerate is, and the rate of the physics engine, which is always 50 FPS, and is how frequently the positions of vessels and parts are updated.
+The sync setting controls how often the camera's position will be updated. In Unity, KSP's game engine, there are two (sort of) independent frame-rates. The rate that new frames are rendered, which is whatever your final framerate is, and the rate of the physics engine, which is always 50 FPS, and is how frequently the positions of vessels and parts are updated.
 
 **For the most stable camera movement, you should select 'Physics',** this way the camera will update in-step with the movement of vessels and parts.
 
