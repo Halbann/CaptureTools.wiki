@@ -22,7 +22,7 @@
     - Why is 24 FPS the default frame-rate?
     - Frame of Reference
 - **[[Physics]]**
-    - Slow Motion
+    - Slow motion
 - **[[Animation]]**
 - **[[HDRI]]**
 - **[[Manual Recording]]**
