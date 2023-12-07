@@ -2,4 +2,4 @@ Capture Tools has been made compatible with TUFX, KS3P, BDA, Camera Tools and po
 
 For Camera Tools specifically, you should be able to use the Main Camera to record from the various Capture Tools modes, as well as use the smoothing to get nice transitions between them and in & out of them.
 
-Capture Tools is **not** compatible with ReShade unless using the manual recording workaround described above.
+Capture Tools is **not** compatible with ReShade unless using the [[manual recording|Manual Recording]] workaround.
