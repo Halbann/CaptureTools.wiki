@@ -1,5 +1,5 @@
 > [!warning]
-> This is currently a **workaround**. Sorry! In the future, I'll look into more streamlined methods of manual recording, but the flexibility of an entirely virtual camera is what gives Capture Tools a lot of its power. If you have a use case for manual recording, please let me know over discord **@halbann**, then you can help decide what a streamlined system should look like.
+> This is currently a **workaround**. Sorry! In the future, I'll look into more streamlined methods of manual recording, but the flexibility of an entirely virtual camera is what gives Capture Tools a lot of its power. If you have a use case for manual recording, please let me know over discord **@halbann**. Then you can help me decide what a streamlined system should look like.
 
 Sometimes it's not enough to use the Main Camera mode: when you need to record the entire UI, when you want to use ReShade, or you discover an incompatibility with a mod. Fortunately, you can still use Capture Tools to regulate the timing of the game and remove duplicate frames from footage, although the workflow isn't as convenient as using the main camera.
 
