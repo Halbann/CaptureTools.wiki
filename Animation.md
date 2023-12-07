@@ -1,4 +1,4 @@
-With the animation tool you can play a short building animation of the current vessel either in the editor on in-flight. The animation isn't based on the order that the parts were actually placed in, just their position in the part tree.
+With the animation tool you can play a short building animation of the current vessel either in the editor or in-flight. The animation isn't based on the order that the parts were actually placed in, just their position in the part tree.
 
 The Capture Tools UI can be opened in the editor with `F8`.
 
