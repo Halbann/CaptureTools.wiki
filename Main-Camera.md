@@ -7,7 +7,7 @@ The recording resolution and aspect ratio can be set however you like, at the co
 > [!NOTE]
 > The height of a 4K image is 2160 pixels, the most common film aspect ratio is 2.4 to 1. Recently, 2 to 1 has become popular as it fills the entire screen on mobile.
 
-## Smoothing
+### Smoothing
 
 The main camera is smoothed according to one overall smoothing amount, which can then be fine-tuned with a multiplier for each type of movement. The final smoothing amount is the **time in seconds** that it should take for a camera move to complete, times the multiplier for that type of movement.
 
