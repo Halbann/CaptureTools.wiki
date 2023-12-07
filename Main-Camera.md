@@ -25,7 +25,7 @@ The main camera is smoothed according to one overall smoothing amount, which can
 
 I'm also glad to hear any ideas you may have for new smoothing features.
 
-## How does audio capture work?
+### How does audio capture work?
 
 Capture Tools records video by collecting each new frame as it is rendered.
 
@@ -35,12 +35,12 @@ This makes recording audio difficult, as sound still plays as normal even when t
 
 This means that you can't hear the audio as it is being recorded, and it is **saved as a separate audio file from the video recording**. Unfortunately, Unity's audio rendering system isn't designed to render from multiple different perspectives, so audio is limited to the main camera.
 
-## How do I record the UI?
+### How do I record the UI?
 
 The 'Draw UI' setting will render the flight UI to the main camera output exactly as it appears on your screen. This means that bits of floating UI like vessel labels won't line up all the time if you have a high smoothing setting.
 
 This option doesn't include most mod windows, the kind that are usually black and partly transparent. Those are added to the screen after all of Unity's normal rendering is complete, so Capture Tools can't access them. If you need to record the entire UI, including mod windows, have a look at the batch script section of this manual.
 
-## Can I record IVA views?
+### Can I record IVA views?
 
 No, Capture Tools doesn't currently support IVA views through the main camera, although it is on the list of planned features.
