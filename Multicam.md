@@ -3,8 +3,7 @@ The multicam mode is used for recording cinematic perspectives from several vess
 The result of a multicam recording is **separate video files** in `Captures\Multicam`, one for each vessel, which you can then bring into any editing software like Davinci Resolve to arrange as you like or cut between using Davinci's Multicam feature. The timecodes of each clip are added to the metadata, so any perspectives that come in mid-recording should be synced up.
 
 > [!TIP]
-> Davinci Resolve Multicam Tutorial:
-> https://youtu.be/AEEGsTSNuFs
+> [Davinci Resolve Multicam Tutorial](https://youtu.be/AEEGsTSNuFs)
 
 Multicam can record at the same time that the main camera is recording.
 
