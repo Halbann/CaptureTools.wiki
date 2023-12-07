@@ -1,0 +1,1 @@
+I'm very interested to hear what you have to say about Capture Tools. Please get in touch over Discord @halbann if you need help with anything, would like to request a feature, or run into any issues.
