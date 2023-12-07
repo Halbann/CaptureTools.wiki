@@ -1,4 +1,4 @@
-### What can Capture Tools do?
+## What can Capture Tools do?
 
 Capture Tools has two main features, **Capture** and **Trace**. Capture directly records **video files** from inside KSP, while Trace records the **positions** of every part in each frame, which you can then import into Blender using an add-on.
 
@@ -10,11 +10,11 @@ For more advanced use cases, Capture Tools includes a **batch script** that allo
 
 Capture Tools is primarily intended for people who want to make **cinematics** and **animations**.
 
-### How do I open the UI?
+## How do I open the UI?
 
 The Capture Tools button should appear in the stock toolbar in flight, it's a red recording button, you can also open the UI in Flight or in the Editor with `F8`.
 
-### Where do Captures go?
+## Where do Captures go?
 
 By default, Capture Tools creates a new folder in your KSP directory called `Captures`, which contains subfolders for each type of capture. You can change this location in Capture Tools' config file under `GameData\CaptureTools\PluginData\config.cfg`.
 
