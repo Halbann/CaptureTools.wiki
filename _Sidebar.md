@@ -1,4 +1,4 @@
-- **Introduction**
+- **[[Introduction]]**
     - What can Capture Tools do?
     - How do I open the UI?
     - Where do Captures go?
