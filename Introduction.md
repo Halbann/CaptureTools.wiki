@@ -1,4 +1,3 @@
-## Introduction
 ### What can Capture Tools do?
 
 Capture Tools has two main features, **Capture** and **Trace**. Capture directly records **video files** from inside KSP, while Trace records the **positions** of every part in each frame, which you can then import into Blender using an add-on.
