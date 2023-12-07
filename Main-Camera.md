@@ -6,7 +6,7 @@ Depending on your smoothing settings, you can use it as a normal camera with mov
 
 The recording resolution and aspect ratio can be set however you like, at the cost of longer render times.
 
-> [!TIP]
+> [!NOTE]
 > The height of a 4K image is 2160 pixels, the most common film aspect ratio is 2.4 to 1. Recently, 2 to 1 has become popular as it fills the entire screen on mobile.
 
 #### Smoothing
