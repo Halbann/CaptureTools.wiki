@@ -11,7 +11,7 @@ The recording resolution and aspect ratio can be set however you like, at the co
 
 The main camera is smoothed according to one overall smoothing amount, which can then be fine-tuned with a multiplier for each type of movement. The final smoothing amount is the **time in seconds** that it should take for a camera move to complete, times the multiplier for that type of movement.
 
-> [!INFO]
+> [!note]
 > - **Position**: the point that the camera pivots around, usually the center of mass.
 > - **Pivot**: moving around the vessel with the right mouse button.
 > - **Pan**: tilting the camera around with the middle mouse button.
