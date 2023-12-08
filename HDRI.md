@@ -5,7 +5,7 @@ It can take several seconds to take a high resolution HDRI, during which time th
 The Capture Tools UI can be opened in the editor with `F8`.
 
 > [!note]
-> For the colours to look correct, you need to set the texture node's colour space to **Linear Rec.709** and add a **Gamma node set to 2.2** following the texture.
+> For the colours to look correct, you need to set the texture node's colour space to **Linear Rec.709** and add a **Gamma node set to 2.2**, following the texture.
 
 > [!CAUTION]
 > There is an incompatibility with Scatterer that causes the edges of clouds to look black, and not always map to the planet properly. This is planned to be fixed.
