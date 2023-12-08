@@ -19,3 +19,8 @@ The Capture Tools button should appear in the stock toolbar in flight, it's a re
 By default, Capture Tools creates a new folder in your KSP directory called `Captures`, which contains subfolders for each type of capture. You can change this location in Capture Tools' config file under `GameData\CaptureTools\PluginData\config.cfg`.
 
 The backslash `\` button in the top-right of the Capture Tools UI will take you straight to the Captures folder.
+
+## I don't have Capture Tools, where can I get it?
+
+Capture Tools is available on Gumroad:
+https://halban.gumroad.com/l/CaptureTools
