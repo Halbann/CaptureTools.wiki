@@ -2,6 +2,7 @@
     - What can Capture Tools do?
     - How do I open the UI?
     - Where do Captures go?
+    - Where can I get Capture Tools?
 - **[[Capture]]**  
     - How do I start a recording?  
     - What does CRF mean?  
