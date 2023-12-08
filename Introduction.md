@@ -1,10 +1,10 @@
 ## What can Capture Tools do?
 
-Capture Tools has two main features, **Capture** and **Trace**. Capture directly records **video files** from inside KSP, while Trace records the **positions** of every part in each frame, which you can then import into Blender using an add-on.
+Capture Tools has two main features, **[[Capture]]** and **[[Trace]]**. Capture directly records **video files** from inside KSP, while Trace records the **positions** of every part in each frame, which you can then import into Blender using an add-on.
 
-Capture has two modes: Main Camera, which records a smoothed out version of KSP's main camera, and Multicam, which records an individual perspective from each vessel with automatic camera movement.
+Capture has two modes: [[Main Camera]], which records a smoothed out version of KSP's main camera, and [[Multicam]], which records an individual perspective from each vessel with automatic camera movement.
 
-Capture Tools also includes a few small miscellaneous tools, including detailed **Timing** controls, control over **Physics interpolation**, a vessel-building **animation**, and **HDRI** capture.
+Capture Tools also includes a few small miscellaneous tools, including detailed **[[Timing]]** controls, control over **[[Physics]] interpolation**, a vessel-building **[[animation]]**, and **[[HDRI]]** capture.
 
 For more advanced use cases, Capture Tools includes a **batch script** that allows you to remove duplicate frames from footage recorded with external recording software, like OBS, while running Capture Tools to keep the timing constant. This can be handy for when you need to record everything visible on the screen like ReShade effects and mod windows.
 
