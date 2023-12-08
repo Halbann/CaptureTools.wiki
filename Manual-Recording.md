@@ -5,6 +5,8 @@ Sometimes it's not enough to use the Main Camera mode: when you need to record t
 
 For this, you'll need to download Capture Tools duplicate frame removal batch script called 'Decimate'. Don't forget to unzip the file, it should contain a folder that has the batch file, and folders for original and decimated (smoothed) footage.
 
+I recommend [OBS](https://obsproject.com/) for manual recording.
+
 > [!important]
 > - Make sure your recording software is set to record .mp4 files.
 > ___
