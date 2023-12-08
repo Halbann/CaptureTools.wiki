@@ -39,7 +39,7 @@ This means that you can't hear the audio as it is being recorded, and it is **sa
 
 The 'Draw UI' setting will render the flight UI to the main camera output exactly as it appears on your screen. This means that bits of floating UI like vessel labels won't line up all the time if you have a high smoothing setting.
 
-This option doesn't include most mod windows, the kind that are usually black and partly transparent. Those are added to the screen after all of Unity's normal rendering is complete, so Capture Tools can't access them. If you need to record the entire UI, including mod windows, have a look at the batch script section of this manual.
+This option doesn't include most mod windows, the kind that are usually black and partly transparent. Those are added to the screen after all of Unity's normal rendering is complete, so Capture Tools can't access them. If you need to record the entire UI, including mod windows, have a look at the [[manual recording]] section. 
 
 ## Can I record IVA views?
 
