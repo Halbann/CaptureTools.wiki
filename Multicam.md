@@ -24,4 +24,4 @@ By default, each multicam perspective is rendered at a resolution proportional t
 
 ## What does Target Delay do?
 
-Target delay is the time that the camera will wait before transitioning away from a BDA target, should the target change. This is to allow some time for the destruction of any enemy aircraft to be recorded.
+Target delay is the time that the camera will wait before transitioning away from a BDA target, should the target change. This is to allow some time for the destruction of enemy aircraft to be recorded.
