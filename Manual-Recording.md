@@ -26,7 +26,7 @@ I recommend [OBS](https://obsproject.com/) for manual recording.
 > - Begin a main camera recording.
 > - Large white text will flash up on screen to mark the audio sync point.
 > ___
-> - Move the footage from where you recorded it to the batch script folder.
+> - Move the footage from where you recorded it to the batch script folder, you can do multiple files at the same time.
 > - *If you recorded at a frame-rate other than 30 fps, open the script folder and change both instances of '30' in `decimateCaptureAll.bat` to your desired frame-rate.*
 > - Run `DOUBLE CLICK.bat`.
 > - After the script has run, the original files will be moved to `Originals` and the smoothed footage will be saved in `Decimated`.
