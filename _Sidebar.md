@@ -1,0 +1,32 @@
+- **[[Introduction]]**
+    - [What can Capture Tools do?](../Introduction#what-can-capture-tools-do)
+    - [How do I open the UI?](../Introduction#how-do-i-open-the-ui)
+    - [Where do Captures go?](../Introduction#where-do-captures-go)
+    - [Where can I get Capture Tools?](../Introduction#i-dont-have-capture-tools-where-can-i-get-it)
+- **[[Capture]]**
+    - [How do I start a recording?](https://github.com/Halbann/CaptureTools/wiki/Capture#how-do-i-start-a-recording) 
+    - [What does CRF mean?](https://github.com/Halbann/CaptureTools/wiki/Capture#what-does-crf-mean)
+    - [Capture Frame Rate and Playback Frame Rate](https://github.com/Halbann/CaptureTools/wiki/Capture#capture-frame-rate-and-playback-frame-rate)
+    - [What is the Sync setting for?](https://github.com/Halbann/CaptureTools/wiki/Capture#what-is-the-sync-setting-for)
+    - [Preview Settings](https://github.com/Halbann/CaptureTools/wiki/Capture#preview-settings)
+    - **[[Main Camera]]**
+        - [Smoothing](https://github.com/Halbann/CaptureTools/wiki/Main-Camera#smoothing)
+        - [How does audio capture work?](https://github.com/Halbann/CaptureTools/wiki/Main-Camera#how-does-audio-capture-work)
+        - [How do I record the UI?](https://github.com/Halbann/CaptureTools/wiki/Main-Camera#how-do-i-record-the-ui)
+        - [Can I record IVA views?](https://github.com/Halbann/CaptureTools/wiki/Main-Camera#can-i-record-iva-views)
+    - **[[Multicam]]**
+        - [Can I select which vessels are in the multicam?](https://github.com/Halbann/CaptureTools/wiki/Multicam#can-i-select-which-vessels-are-in-the-multicam)
+        - [Why is it low resolution?](https://github.com/Halbann/CaptureTools/wiki/Multicam#why-is-it-low-resolution)
+        - [What does Target Delay do?](https://github.com/Halbann/CaptureTools/wiki/Multicam#what-does-target-delay-do)
+- **[[Trace]]**
+    - [How do I install the Blender add-on?](https://github.com/Halbann/CaptureTools/wiki/Trace#how-do-i-install-the-blender-add-on)
+    - [Why is 24 FPS the default frame-rate?](https://github.com/Halbann/CaptureTools/wiki/Trace#why-is-24-fps-the-default-frame-rate)
+    - [Frame of Reference](https://github.com/Halbann/CaptureTools/wiki/Trace#frame-of-reference)
+- **[[Physics]]**
+    - [Slow Motion](https://github.com/Halbann/CaptureTools/wiki/Physics#slow-motion)
+- **[[Animation]]**
+- **[[HDRI]]**
+- **[[Manual Recording]]**
+- **[[Mod Integration]]**
+- **[[Feedback]]**
+- **[[Known Issues]]**
