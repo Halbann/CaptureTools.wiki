@@ -1,8 +1,8 @@
 - **[[Introduction]]**
-    - [What can Capture Tools do?](../Introduction#what-can-capture-tools-do)
-    - [How do I open the UI?](../Introduction#how-do-i-open-the-ui)
-    - [Where do Captures go?](../Introduction#where-do-captures-go)
-    - [Where can I get Capture Tools?](../Introduction#i-dont-have-capture-tools-where-can-i-get-it)
+    - [What can Capture Tools do?](https://github.com/Halbann/CaptureTools/wiki/Introduction#what-can-capture-tools-do)
+    - [How do I open the UI?](https://github.com/Halbann/CaptureTools/wiki/Introduction#how-do-i-open-the-ui)
+    - [Where do Captures go?](https://github.com/Halbann/CaptureTools/wiki/Introduction#where-do-captures-go)
+    - [Where can I get Capture Tools?](https://github.com/Halbann/CaptureTools/wiki/Introduction#i-dont-have-capture-tools-where-can-i-get-it)
 - **[[Capture]]**
     - [How do I start a recording?](https://github.com/Halbann/CaptureTools/wiki/Capture#how-do-i-start-a-recording) 
     - [What does CRF mean?](https://github.com/Halbann/CaptureTools/wiki/Capture#what-does-crf-mean)
